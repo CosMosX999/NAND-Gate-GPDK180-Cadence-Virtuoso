@@ -1,0 +1,13 @@
+# Cadence temporary and lock files
+*.log
+*.tmp
+*.bak
+*.swp
+*.cdslck
+
+# Temporary/cache folders
+cache/
+tmp/
+
+# Cadence generated thumbnails
+thumbnail_*.png
